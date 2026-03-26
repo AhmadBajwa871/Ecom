@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+@theme {
+  /* Colors */
+  --color-primary: #4263eb;
+  --color-secondary: #63e6be;
+
+  /* Container */
+  --container-center: true;
+  --container-padding: 1rem;
+  --container-padding-sm: 3rem;
+}
